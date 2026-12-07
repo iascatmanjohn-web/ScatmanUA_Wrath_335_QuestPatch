@@ -1,0 +1,21 @@
+## Interface: 30300
+## Title: ClassicUA Quest Patch (3.3.5a)
+## Notes: Ukrainian quest translation for WoW 3.3.5a
+## Author: ClassicUA
+
+Init.lua
+QuestPatch.lua
+
+entries\classic\classic_quest_both.lua
+entries\classic\classic_quest_alliance.lua
+entries\classic\classic_quest_horde.lua
+Harvest_classic.lua
+
+entries\tbc\tbc_quest_both.lua
+entries\tbc\tbc_quest_alliance.lua
+entries\tbc\tbc_quest_horde.lua
+Harvest_tbc.lua
+
+entries\wrath\wrath_quest_both.lua
+entries\wrath\wrath_quest_alliance.lua
+entries\wrath\wrath_quest_horde.lua
